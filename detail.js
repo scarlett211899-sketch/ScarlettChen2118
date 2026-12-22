@@ -1,0 +1,7 @@
+const params=new URLSearchParams(location.search);const slug=params.get("project");const project=(window.PROJECTS||[]).find(p=>p.slug===slug)||window.PROJECTS[0];const root=document.getElementById("projectDetail");
+if(project&&root){
+ document.title=project.title+" — Scarlett Chen";
+ root.innerHTML=`<p class="eyebrow">PROJECT / ${project.id} — ${project.year}</p><h1 class="detail-title" id="detailTitle"></h1><p class="detail-intro" id="detailIntro"></p><div class="detail-hero ${project.tone}">${project.cover?`<img src="${project.cover}" alt="${project.title}">`:`<span>${project.title.toUpperCase()}</span>`}</div><div class="detail-info"><div><p class="eyebrow">DISCIPLINE</p><p id="detailCategory"></p></div><div><p class="eyebrow">YEAR</p><p>${project.year}</p></div><div><p class="eyebrow">ABOUT</p><p id="detailBody"></p></div></div><div class="detail-placeholder"><span>IMAGE / VIDEO SEQUENCE</span><p>Add your project images and video links here. See README for editing instructions.</p></div><a class="back-link" href="index.html#work">← ALL PROJECTS</a>`;
+ window.renderDetailLanguage=()=>{document.getElementById("detailTitle").textContent=currentLang==="en"?project.title:project.titleZh;document.getElementById("detailIntro").textContent=currentLang==="en"?project.summary:project.summaryZh;document.getElementById("detailCategory").textContent=currentLang==="en"?project.category:project.categoryZh;document.getElementById("detailBody").textContent=currentLang==="en"?project.summary:project.summaryZh;};
+ window.renderDetailLanguage();
+}
