@@ -33,3 +33,13 @@ To add a project, copy one object in `window.PROJECTS` and change its fields. Pu
 
 ## Important
 This is a first visual prototype, not a finished portfolio. Replace the sample project copy and placeholder covers with your real work. Update `hello@example.com` in `index.html` to your contact email. GitHub Pages is static hosting: there is no private admin panel or database. Keep this repository public if using GitHub Pages on a free GitHub plan.
+
+
+## Editorial preview update
+
+This revision introduces a cooler fashion-editorial direction:
+- Porcelain White (`#F5F6F3`) as the main canvas
+- PANTONE 14-4812 Aqua Splash as a restrained accent (the on-screen hex is an approximation)
+- Soft Charcoal typography, generous whitespace, and a more editorial hero composition
+
+The sample projects and abstract covers are still placeholders. Replace them with your own project imagery and final copy before treating the portfolio as complete. The contact address is still `hello@example.com` and should be updated.
