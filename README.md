@@ -43,3 +43,8 @@ This revision introduces a cooler fashion-editorial direction:
 - Soft Charcoal typography, generous whitespace, and a more editorial hero composition
 
 The sample projects and abstract covers are still placeholders. Replace them with your own project imagery and final copy before treating the portfolio as complete. The contact address is still `hello@example.com` and should be updated.
+
+## Visual direction update
+The current preview uses a minimal, image-led editorial layout inspired by contemporary fragrance and design storefronts: compact announcement bar, restrained navigation, oversized sans-serif typography, generous whitespace, large still-life hero image, and clean project merchandising-style grids. The palette remains Porcelain White with restrained Aqua Splash digital accents and Soft Charcoal text.
+
+Fonts: Manrope for display typography and DM Sans for body/UI. Both are loaded from Google Fonts; local system fallbacks are provided.
