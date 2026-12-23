@@ -48,9 +48,3 @@ The sample projects and abstract covers are still placeholders. Replace them wit
 The current preview uses a minimal, image-led editorial layout inspired by contemporary fragrance and design storefronts: compact announcement bar, restrained navigation, oversized sans-serif typography, generous whitespace, large still-life hero image, and clean project merchandising-style grids. The palette remains Porcelain White with restrained Aqua Splash digital accents and Soft Charcoal text.
 
 Fonts: Manrope for display typography and DM Sans for body/UI. Both are loaded from Google Fonts; local system fallbacks are provided.
-
-
-## Storefront-inspired update
-This version borrows the structure of a contemporary fragrance storefront for portfolio use: announcement strip, compact global navigation, collection-led hero, featured project cards, category browsing, editorial campaign panel, creator profile and multi-column footer. Project cards are portfolio entries, not purchasable products.
-
-Typography has been simplified to a neutral Helvetica/Arial grotesk system stack. The previous Manrope/DM Sans display pairing and oversized tight-tracked display styling have been removed. The original porcelain-white / aqua / charcoal palette remains.
